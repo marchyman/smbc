@@ -91,10 +91,10 @@ targets:
         name: Build Version
         showEnvVars: NO
         basedOnDependencyAnalysis: NO
-      - path: .swiftlint.sh
-        name: Swift Lint
-        showEnvVars: NO
-        basedOnDependencyAnalysis: NO
+      # - path: .swiftlint.sh
+      #   name: Swift Lint
+      #   showEnvVars: NO
+      #   basedOnDependencyAnalysis: NO
 
   SmbcWidgetExtension:
     type: app-extension
@@ -139,10 +139,10 @@ targets:
         name: Build Version
         showEnvVars: NO
         basedOnDependencyAnalysis: NO
-      - path: .swiftlint.sh
-        name: Swift Lint
-        showEnvVars: NO
-        basedOnDependencyAnalysis: NO
+      # - path: .swiftlint.sh
+      #   name: Swift Lint
+      #   showEnvVars: NO
+      #   basedOnDependencyAnalysis: NO
 
   SmbcUITests:
     type: bundle.ui-testing

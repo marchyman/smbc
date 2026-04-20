@@ -25,7 +25,11 @@ extension GalleryModel {
         from server: String,
         start: Bool = false
     ) async throws -> String {
-        let urlPath = "\(server)/raw.php?\(name)"
+        // path is server/file with an 'r' appended. The 'r' is magic
+        // in that it tells the back end smbc web processor, snafucgi,
+        // to return the raw contents of the file (without the 'r').
+        // web markdown-to-html processing is skipped.
+        let urlPath = "\(server)/\(name)r"
         if let url = URL(string: urlPath) {
             let configuration = URLSessionConfiguration.default
             let session = URLSession(

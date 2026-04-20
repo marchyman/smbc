@@ -10,12 +10,12 @@ import UDF
 
 @main
 struct SmbcApp: App {
-    @State private var galleryStore = Store(initialState: GalleryState(),
-                                            reduce: GalleryReducer(),
-                                            name: "Gallery Store")
-    @State private var scheduleStore = Store(initialState: ScheduleState(),
-                                            reduce: ScheduleReducer(),
-                                            name: "Schedule Store")
+    private var galleryStore = Store(initialState: GalleryState(),
+                                     reduce: GalleryReducer(),
+                                     name: "Gallery Store")
+    private var scheduleStore = Store(initialState: ScheduleState(),
+                                      reduce: ScheduleReducer(),
+                                      name: "Schedule Store")
     var body: some Scene {
         WindowGroup {
             ContentView()
