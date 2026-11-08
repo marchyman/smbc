@@ -23,7 +23,7 @@ struct ImageView: View {
                 case let .success(image):
                     image
                         .resizable()
-                        .aspectRatio(contentMode: .fit)
+                        .scaledToFit()
                         .cornerRadius(7)
                         .padding(.horizontal)
                 default:

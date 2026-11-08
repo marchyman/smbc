@@ -18,6 +18,10 @@ $(PROJECT).xcodeproj/project.pbxproj:	project.yml
 proj:
 	xcodegen
 
+# lint
+lint:
+	swiftlint AppModules/Sources SharedModules/Sources Smbc SmbcWidget
+
 # Update the json data files in the project from the current values
 # on the smbc web site. Only works on snafu machines
 
