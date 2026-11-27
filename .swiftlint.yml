@@ -5,9 +5,8 @@ disabled_rules:
 included:
 
 excluded:
-  - .build
+  - "**/.build"
   - "**/resource_bundle_accessor.swift"
-  - SmbcWidget
 
 cyclomatic_complexity:
   ignores_case_statements: true

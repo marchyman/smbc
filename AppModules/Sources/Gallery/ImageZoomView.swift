@@ -26,7 +26,7 @@ struct ImageZoomView: View {
                 case let .success(image):
                     image
                         .resizable()
-                        .scaledToFit()
+                        .scaledToFill()
                         .cornerRadius(7)
                         .offset(offset)
                         .padding()
